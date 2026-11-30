@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-29T17:16:59.435Z",
+  "generatedAt": "2026-11-30T21:46:26.416Z",
   "profile": {
     "name": "FabeneShoot | Skins",
     "avatar": "https://avatars.steamstatic.com/60a08004ab4caf17dee67aeabda1d156d08dff11_full.jpg",
     "url": "https://steamcommunity.com/id/juninfb/",
     "level": 27,
     "memberSince": "2011-08-25T18:15:35.000Z",
-    "online": true,
+    "online": false,
     "currentGame": null
   },
   "library": {
     "gameCount": 170,
     "playedCount": 115,
-    "totalHours": 4432,
+    "totalHours": 4434,
     "topGames": [
       {
         "name": "Counter-Strike 2",
-        "hours": 1331.9,
-        "recentHours": 10.4
+        "hours": 1333.5,
+        "recentHours": 12
       },
       {
         "name": "Dota 2",
-        "hours": 777.4,
-        "recentHours": 4.4
+        "hours": 778.3,
+        "recentHours": 5.4
       },
       {
         "name": "Digimon Masters Online",
@@ -42,17 +42,17 @@
     ]
   },
   "recent": {
-    "totalHours": 15,
+    "totalHours": 17.6,
     "games": [
       {
         "name": "Counter-Strike 2",
-        "hours": 1331.9,
-        "recentHours": 10.4
+        "hours": 1333.5,
+        "recentHours": 12
       },
       {
         "name": "Dota 2",
-        "hours": 777.4,
-        "recentHours": 4.4
+        "hours": 778.3,
+        "recentHours": 5.4
       },
       {
         "name": "Fall Guys",
