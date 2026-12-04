@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:49:18.032Z",
+  "generatedAt": "2026-12-04T17:31:52.690Z",
   "profile": {
     "name": "FabeneShoot | Skins",
     "avatar": "https://avatars.steamstatic.com/60a08004ab4caf17dee67aeabda1d156d08dff11_full.jpg",
@@ -17,7 +17,7 @@
       {
         "name": "Counter-Strike 2",
         "hours": 1337.8,
-        "recentHours": 15.4
+        "recentHours": 14.6
       },
       {
         "name": "Dota 2",
@@ -42,12 +42,12 @@
     ]
   },
   "recent": {
-    "totalHours": 20.3,
+    "totalHours": 19.5,
     "games": [
       {
         "name": "Counter-Strike 2",
         "hours": 1337.8,
-        "recentHours": 15.4
+        "recentHours": 14.6
       },
       {
         "name": "Dota 2",
