@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:43:19.903Z",
+  "generatedAt": "2026-12-14T00:18:14.078Z",
   "profile": {
     "name": "FabeneShoot | Skins",
     "avatar": "https://avatars.steamstatic.com/60a08004ab4caf17dee67aeabda1d156d08dff11_full.jpg",
@@ -12,17 +12,17 @@
   "library": {
     "gameCount": 170,
     "playedCount": 115,
-    "totalHours": 4446,
+    "totalHours": 4447,
     "topGames": [
       {
         "name": "Counter-Strike 2",
-        "hours": 1344.6,
-        "recentHours": 13.4
+        "hours": 1345.3,
+        "recentHours": 11.8
       },
       {
         "name": "Dota 2",
-        "hours": 778.3,
-        "recentHours": 0.9
+        "hours": 778.9,
+        "recentHours": 1.2
       },
       {
         "name": "Digimon Masters Online",
@@ -42,22 +42,22 @@
     ]
   },
   "recent": {
-    "totalHours": 16.3,
+    "totalHours": 16.7,
     "games": [
       {
         "name": "Counter-Strike 2",
-        "hours": 1344.6,
-        "recentHours": 13.4
+        "hours": 1345.3,
+        "recentHours": 11.8
       },
       {
         "name": "Path of Exile 2",
-        "hours": 2.1,
-        "recentHours": 2
+        "hours": 3.8,
+        "recentHours": 3.7
       },
       {
         "name": "Dota 2",
-        "hours": 778.3,
-        "recentHours": 0.9
+        "hours": 778.9,
+        "recentHours": 1.2
       }
     ]
   }
