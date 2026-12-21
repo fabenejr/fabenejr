@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T14:57:02.056Z",
+  "generatedAt": "2026-12-21T18:21:42.442Z",
   "profile": {
     "name": "FabeneShoot | Skins",
     "avatar": "https://avatars.steamstatic.com/60a08004ab4caf17dee67aeabda1d156d08dff11_full.jpg",
     "url": "https://steamcommunity.com/id/juninfb/",
     "level": 27,
     "memberSince": "2011-08-25T18:15:35.000Z",
-    "online": true,
+    "online": false,
     "currentGame": null
   },
   "library": {
@@ -16,8 +16,8 @@
     "topGames": [
       {
         "name": "Counter-Strike 2",
-        "hours": 1348,
-        "recentHours": 7.6
+        "hours": 1348.8,
+        "recentHours": 6.1
       },
       {
         "name": "Dota 2",
@@ -42,17 +42,17 @@
     ]
   },
   "recent": {
-    "totalHours": 18.4,
+    "totalHours": 17.5,
     "games": [
       {
         "name": "Path of Exile 2",
-        "hours": 10.3,
-        "recentHours": 10.2
+        "hours": 10.9,
+        "recentHours": 10.8
       },
       {
         "name": "Counter-Strike 2",
-        "hours": 1348,
-        "recentHours": 7.6
+        "hours": 1348.8,
+        "recentHours": 6.1
       },
       {
         "name": "Dota 2",
