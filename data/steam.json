@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:04:40.943Z",
+  "generatedAt": "2026-12-26T15:24:28.112Z",
   "profile": {
     "name": "FabeneShoot | Skins",
     "avatar": "https://avatars.steamstatic.com/60a08004ab4caf17dee67aeabda1d156d08dff11_full.jpg",
@@ -42,12 +42,12 @@
     ]
   },
   "recent": {
-    "totalHours": 18,
+    "totalHours": 16.8,
     "games": [
       {
         "name": "Path of Exile 2",
         "hours": 11.2,
-        "recentHours": 11
+        "recentHours": 9.8
       },
       {
         "name": "Counter-Strike 2",
