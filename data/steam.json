@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:40:40.558Z",
+  "generatedAt": "2026-12-31T16:52:53.330Z",
   "profile": {
     "name": "FabeneShoot | Skins",
     "avatar": "https://avatars.steamstatic.com/60a08004ab4caf17dee67aeabda1d156d08dff11_full.jpg",
@@ -17,7 +17,7 @@
       {
         "name": "Counter-Strike 2",
         "hours": 1349.6,
-        "recentHours": 4.3
+        "recentHours": 3.7
       },
       {
         "name": "Dota 2",
@@ -42,17 +42,17 @@
     ]
   },
   "recent": {
-    "totalHours": 11.7,
+    "totalHours": 8.1,
     "games": [
       {
         "name": "Path of Exile 2",
         "hours": 11.2,
-        "recentHours": 7.4
+        "recentHours": 4.4
       },
       {
         "name": "Counter-Strike 2",
         "hours": 1349.6,
-        "recentHours": 4.3
+        "recentHours": 3.7
       }
     ]
   }
